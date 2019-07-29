@@ -1,3 +1,3 @@
 Welcome to the _multipolator_ wiki!
 
-![image](logo.jpeg = 250x250)
+![test](https://github.com/favicon.ico)

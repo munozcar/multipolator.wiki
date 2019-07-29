@@ -1,3 +1,3 @@
 Welcome to the _multipolator_ wiki!
 
-![test](./logo.jpeg)
+![](https://github.com/munozcar/multipolator/blob/master/logo.jpeg)

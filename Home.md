@@ -1,3 +1,3 @@
 Welcome to the _multipolator_ wiki!
 
-[[logo.jpeg]]
+[[/logo.jpeg]]
